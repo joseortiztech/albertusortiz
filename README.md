@@ -45,11 +45,9 @@ I'm always open to networking and professional opportunities. Feel free to reach
 
 ### :zap: Actividad reciente
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [joseortiztech/dbt_project](https://github.com/joseortiztech/dbt_project)<br>
-2. ⬆️ Pushed undefined commit(s) to [joseortiztech/dbt_project](https://github.com/joseortiztech/dbt_project)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Thursday, December 3rd, 2026, 10:21:40 PM
+Last Updated: Friday, December 4th, 2026, 11:42:28 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 
